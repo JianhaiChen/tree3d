@@ -1,0 +1,13 @@
+Package: tree3d
+Title: Trees of Genomes from 3D Genome and Chromatin Features
+Version: 0.1.0
+Authors@R: person("Jianhai", "Chen", email = "jianhaic@uci.edu", role = c("aut", "cre"))
+Description: Builds neighbour-joining trees whose characters are 3D genome
+    features (A/B compartment scores, TAD boundary density, loop strength) or
+    other chromatin features (accessibility, DNA methylation) measured at the
+    same orthologous loci in several genomes or subgenome copies. Distance is
+    1 - Spearman correlation across loci; support comes from a block bootstrap
+    that resamples whole genomic blocks to respect spatial autocorrelation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: ape, stats

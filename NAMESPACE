@@ -1,0 +1,5 @@
+export(tree3d, loci_blocks)
+S3method(print, tree3d)
+S3method(plot, tree3d)
+importFrom(ape, nj, root, plot.phylo, nodelabels, add.scale.bar)
+importFrom(stats, cor, complete.cases)
